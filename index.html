@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy 25th, Mehwish 🎀</title>
+<link href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffe3ee;--hot:#ff4f93;--soft:#ffb3cf;--ink:#1c1016;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Quicksand,sans-serif;font-weight:500;color:var(--ink);background:var(--bg) radial-gradient(var(--soft) 2px,transparent 2px) 0 0/28px 28px;text-align:center;overflow-x:hidden}
+h1,h2{font-family:'Berkshire Swash',cursive;font-weight:400}
+h1{font-size:clamp(2.6rem,11vw,5.5rem);color:var(--hot);text-shadow:3px 3px 0 var(--ink)}
+h2{font-size:2rem;margin-bottom:18px}
+section{max-width:680px;margin:0 auto;padding:48px 18px}
+button{font:700 1rem Quicksand,sans-serif;background:var(--ink);color:var(--white);border:0;border-radius:99px;padding:13px 26px;cursor:pointer;margin:6px}
+button:hover{background:var(--hot)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+#gate{position:fixed;inset:0;z-index:5;background:var(--bg);display:grid;place-content:center;padding:20px}
+.card{background:var(--white);border:3px solid var(--ink);border-radius:28px;padding:30px 24px;box-shadow:8px 8px 0 var(--hot)}
+input{font:700 1.1rem Quicksand;text-align:center;padding:12px;border:2px solid var(--ink);border-radius:99px;width:100%;margin:14px 0}
+.bow{font-size:3.5rem}
+.shake{animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-10px)}75%{transform:translateX(10px)}}
+#site{display:none}
+.pass{display:flex;flex-wrap:wrap;text-align:left;background:var(--white);border-radius:22px;overflow:hidden;border:3px solid var(--ink)}
+.pass>div{padding:22px}
+.main{flex:1 1 300px}
+.stub{flex:1 1 150px;background:var(--ink);color:var(--soft);border-left:4px dashed var(--soft)}
+.row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:14px}
+.row b,.stub b{display:block;font-size:1.2rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.flip{height:150px;perspective:700px;background:none;padding:0;margin:0;color:var(--ink)}
+.flip:hover{background:none}
+.flip span{display:block;position:relative;height:100%;transform-style:preserve-3d;transition:transform .6s}
+.flip.on span{transform:rotateY(180deg)}
+.flip i{position:absolute;inset:0;display:grid;place-content:center;padding:12px;border-radius:20px;border:3px solid var(--ink);background:var(--white);font-style:normal;backface-visibility:hidden}
+.flip i+i{transform:rotateY(180deg);background:var(--hot);color:var(--white)}
+.candles{display:flex;justify-content:center;gap:28px}
+.candle{width:14px;height:55px;background:repeating-linear-gradient(45deg,var(--white) 0 6px,var(--hot) 6px 12px);position:relative;cursor:pointer;border:0;border-radius:4px;padding:0;margin:0}
+.candle::after{content:'🔥';position:absolute;top:-30px;left:-6px;animation:flick .5s infinite alternate}
+.candle.out::after{content:'💨';animation:none}
+@keyframes flick{to{transform:scale(1.2) rotate(5deg)}}
+.tier{margin:auto;height:65px;border:3px solid var(--ink);border-radius:18px 18px 6px 6px;background:linear-gradient(var(--white) 30%,var(--soft) 30%)}
+#letter{min-height:260px;text-align:left;line-height:1.8;white-space:pre-line;margin-bottom:12px}
+#wish{font-size:1.2rem;font-weight:700;min-height:3em;margin:12px 0}
+.fx{position:fixed;pointer-events:none;z-index:9;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+.balloon{position:fixed;bottom:-80px;font-size:3rem;cursor:pointer;z-index:4;animation:rise 9s linear forwards;background:none;padding:0}
+.balloon:hover{background:none}
+@keyframes rise{to{transform:translateY(-120vh)}}
+@media(prefers-reduced-motion:reduce){.fx,.balloon{display:none}.candle::after{animation:none}}
+
+:root{--bg:#fff0f6;--hot:#f0629b;--soft:#ffc8dd}
+html{scroll-behavior:smooth}
+body{background:linear-gradient(160deg,#ffe0ee,#fff5f9,#f3e0ff,#ffdbe9) fixed;line-height:1.6}
+h1{text-shadow:0 4px 0 #fff,0 8px 24px #f0629b66}
+.card,.flip i{border:2px solid #fff;background:#ffffffc9;box-shadow:0 14px 40px #f0629b3d}
+.flip i+i{background:var(--hot)}
+button{background:linear-gradient(135deg,#f0629b,#c4458a);box-shadow:0 6px 18px #f0629b55;transition:transform .25s}
+button:hover{transform:translateY(-3px) scale(1.04)}
+.flip,.candle,.balloon,.heart{box-shadow:none}
+.flip,.balloon,.heart{background:none}
+.candle{background:repeating-linear-gradient(45deg,#fff 0 6px,#f0629b 6px 12px)}
+.tier{border-color:#fff;box-shadow:0 10px 24px #f0629b44}
+#gate{background:inherit;background:linear-gradient(160deg,#ffe0ee,#f3e0ff)}
+#gate,#wait{animation:in .9s ease}
+#site{animation:in 1.2s ease}
+@keyframes in{from{opacity:0;transform:scale(.97)}}
+#wait{position:fixed;inset:0;z-index:6;display:grid;place-content:center;padding:16px;background:linear-gradient(160deg,#ffd6e8,#f3e0ff)}
+.time{display:flex;gap:8px;justify-content:center;margin:20px 0}
+.time div{width:68px;padding:12px 0;border-radius:50%/40%;background:#fff;box-shadow:0 8px 20px #f0629b44;font-size:.8rem}
+.time b{display:block;font-size:1.7rem;color:var(--hot)}
+.bunny{font-size:5rem;animation:bob 2.5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px) rotate(4deg)}}
+.heart{font-size:9rem;line-height:1;padding:0;animation:beat 1.6s ease-in-out infinite}
+.heart:hover{background:none}
+@keyframes beat{15%{transform:scale(1.1)}30%{transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.bunny,.heart{animation:none}}
+</style>
+</head>
+<body>
+
+<div id="wait"><div class="card">
+  <div class="bunny">🐰🎀</div>
+  <h2>Something sweet is coming</h2>
+  <p>Your surprise opens on 28 December at 11:59 pm</p>
+  <div class="time"><div><b id="d">0</b>days</div><div><b id="h">0</b>hours</div><div><b id="m">0</b>mins</div><div><b id="sec">0</b>secs</div></div>
+  <p>No peeking, birthday girl 🙈</p>
+</div></div>
+
+<div id="gate">
+  <form class="card" id="form">
+    <div class="bow">🎀</div>
+    <h2>A secret surprise</h2>
+    <p>Only the birthday girl may enter.</p>
+    <input id="pw" type="password" placeholder="Password" aria-label="Password">
+    <button>Unlock my gift</button>
+    <p id="hint">Hint: your name in small letters + your new age</p>
+  </form>
+</div>
+
+<main id="site">
+  <section>
+    <div class="bow">👑🎀</div>
+    <h1>Happy 25th Birthday, Mehwish!</h1>
+    <p>To the calmest, cutest globe-trotter in pink (who secretly loves black 🖤)</p>
+    <button id="music">Play the birthday tune 🎵</button>
+    <button id="party">Throw confetti 🎉</button>
+  </section>
+
+  <section>
+    <h2>Tap my heart 💗</h2>
+    <button class="heart" id="heart" aria-label="Show a compliment">💖</button>
+    <p id="sweet" aria-live="polite" style="font-weight:700;font-size:1.2rem">There are little notes inside</p>
+  </section>
+
+  <section>
+    <h2>Tap the cards 💌</h2>
+    <div class="grid" id="cards"></div>
+  </section>
+
+  <section>
+    <h2>Make a wish 🎂</h2>
+    <p>Tap each candle to blow it out.</p><br><br>
+    <div class="candles"><button class="candle" aria-label="Candle 1"></button><button class="candle" aria-label="Candle 2"></button><button class="candle" aria-label="Candle 3"></button></div>
+    <div class="tier" style="width:180px"></div>
+    <div class="tier" style="width:260px"></div>
+    <p id="wish" aria-live="polite"></p>
+  </section>
+
+  <section>
+    <h2>Wish jar 🫙</h2>
+    <button id="jar">Pull out a wish</button>
+    <p id="jarText" aria-live="polite" style="margin-top:14px;font-weight:700"></p>
+  </section>
+
+  <section>
+    <h2>A letter for you</h2>
+    <div class="card"><p id="letter"></p></div>
+    <button id="read">Open the letter</button>
+  </section>
+
+  <section><p>Made with 💗 just for Mehwish. Pop the balloons!</p></section>
+</main>
+
+<script>
+const $=id=>document.getElementById(id);
+const PASSWORD="mehwish25";
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+function drop(chars,n){
+  for(let i=0;i<n;i++){
+    const e=document.createElement('span');
+    e.className='fx';e.textContent=chars[Math.random()*chars.length|0];
+    e.style.cssText=`left:${Math.random()*96}vw;top:-40px;font-size:${14+Math.random()*20}px;animation-duration:${3+Math.random()*3}s`;
+    document.body.append(e);setTimeout(()=>e.remove(),6000);
+  }
+}
+function balloon(){
+  const b=document.createElement('button');
+  b.className='balloon';b.textContent='🎈';b.setAttribute('aria-label','Pop balloon');
+  b.style.left=Math.random()*85+'vw';
+  b.onclick=()=>{b.textContent='💥';setTimeout(()=>b.remove(),200)};
+  document.body.append(b);setTimeout(()=>b.remove(),9000);
+}
+$('form').onsubmit=e=>{
+  e.preventDefault();
+  if($('pw').value.trim().toLowerCase()===PASSWORD){
+    $('gate').remove();$('site').style.display='block';
+    drop(['🎀','💖','✨','🌸'],80);if(!calm)setInterval(balloon,2500);
+  }else{
+    $('hint').textContent="Not quite! Try your name + 25, no spaces.";
+    const c=$('form');c.classList.remove('shake');void c.offsetWidth;c.classList.add('shake');
+  }
+};
+$('party').onclick=()=>drop(['🎉','🎊','💗','🖤','✨'],70);
+
+[['🌍 Traveller','May your passport run out of empty pages.'],
+ ['🕊️ Calm soul','You make busy days feel peaceful.'],
+ ['🎓 Dream maker','You help students reach the world. That is magic.'],
+ ['🖤 Favourite colour','Elegant, classy, timeless. Just like you.'],
+ ['🌸 Cuteness','Officially off the charts.'],
+ ['📏 5\'7"','Standing tall and shining taller.']
+].forEach(([a,b])=>{
+  const c=document.createElement('button');c.className='flip';
+  c.innerHTML=`<span><i>${a}</i><i>${b}</i></span>`;
+  c.onclick=()=>c.classList.toggle('on');$('cards').append(c);
+});
+
+document.querySelectorAll('.candle').forEach(c=>c.onclick=()=>{
+  c.classList.add('out');
+  if(document.querySelectorAll('.out').length===3){
+    $('wish').textContent="Yay! May every wish you just made come true ✨";drop(['🎂','💖','⭐'],60);
+  }
+});
+
+const wishes=["A dream trip with perfect weather 🌴","Success that follows you everywhere 🌟","Peaceful mornings and good chai ☕","A visa stamp from your favourite country 🛂","Health, happiness and endless smiles 😊","A year as lovely as you are 🌷"];
+let w=0;
+$('jar').onclick=()=>{$('jarText').textContent=wishes[w++%wishes.length];drop(['✨'],12)};
+
+const text="Dear Mehwish,\n\nHappy 25th birthday! You spend your days helping people find their way across the world, so today I hope the world sends some joy back to you.\n\nStay calm, stay kind, keep travelling and never stop being this cute.\n\nWarmest wishes,\nSuffian 🎀";
+$('read').onclick=function(){
+  this.disabled=true;let i=0;const chars=[...text];
+  const t=setInterval(()=>{$('letter').textContent+=chars[i++];if(i>=chars.length)clearInterval(t)},35);
+};
+
+let audio;
+$('music').onclick=()=>{
+  audio?.close();audio=new AudioContext();
+  const n={g:392,a:440,b:494,c:523,d:587,e:659,f:698,G:784};
+  let t=audio.currentTime;
+  "g.5 g.5 a1 g1 c1 b2 g.5 g.5 a1 g1 d1 c2 g.5 g.5 G1 e1 c1 b1 a2 f.5 f.5 e1 c1 d1 c2".split(' ').forEach(x=>{
+    const o=audio.createOscillator(),v=audio.createGain(),len=parseFloat(x.slice(1))*.45;
+    o.type='triangle';o.frequency.value=n[x[0]];
+    v.gain.setValueAtTime(.25,t);v.gain.exponentialRampToValueAtTime(.001,t+len);
+    o.connect(v).connect(audio.destination);o.start(t);o.stop(t+len);t+=len;
+  });
+};
+
+let last=0;
+addEventListener('pointermove',e=>{
+  if(calm||Date.now()-last<90)return;last=Date.now();
+  const h=document.createElement('span');h.className='fx';h.textContent='💕';
+  h.style.cssText=`left:${e.clientX}px;top:${e.clientY}px;animation-duration:4s`;
+  document.body.append(h);setTimeout(()=>h.remove(),900);
+});
+
+const opens=new Date(2026,11,28,23,59,0).getTime();
+let timer;
+function tick(){
+  const left=Math.max(0,Math.ceil((opens-Date.now())/1000));
+  if(!left||location.hash==='#preview'){clearInterval(timer);$('wait').remove();return}
+  $('d').textContent=left/86400|0;$('h').textContent=(left/3600|0)%24;
+  $('m').textContent=(left/60|0)%60;$('sec').textContent=left%60;
+}
+timer=setInterval(tick,1000);tick();
+const sweet=["Your calm is your superpower 🕊️","Cutest smile award goes to you 🏆","The world is lucky you love to explore it 🌍","Pink suits the day, black suits your style 🖤","25 looks adorable on you 🎀"];
+let k=0;
+$('heart').onclick=()=>{$('sweet').textContent=sweet[k++%sweet.length];drop(['💗','🎀','🌸'],18)};
+
+// Change to false before sending: brings back the countdown and password
+const UNLOCKED=false;
+if(UNLOCKED){clearInterval(timer);$('wait')?.remove();$('gate').remove();$('site').style.display='block';drop(['🎀','💖','✨','🌸'],80);if(!calm)setInterval(balloon,2500);}
+</script>
+</body>
+</html>
