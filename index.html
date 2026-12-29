@@ -77,6 +77,12 @@ button:hover{transform:translateY(-3px) scale(1.04)}
 .heart:hover{background:none}
 @keyframes beat{15%{transform:scale(1.1)}30%{transform:scale(1)}}
 @media(prefers-reduced-motion:reduce){.bunny,.heart{animation:none}}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.ph{position:relative;aspect-ratio:3/4;border-radius:18px;overflow:hidden;border:4px solid #fff;background:#ffd6e8;box-shadow:0 10px 24px #f0629b33;display:grid;place-content:center;font-size:.8rem;overflow-wrap:anywhere}
+.ph img,.ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph video{opacity:0;background:#1c1016}
+.ph video.ready{opacity:1;object-fit:contain}
 </style>
 </head>
 <body>
@@ -118,6 +124,16 @@ button:hover{transform:translateY(-3px) scale(1.04)}
   <section>
     <h2>Tap the cards 💌</h2>
     <div class="grid" id="cards"></div>
+  </section>
+
+  <section>
+    <h2>Our little gallery 📸</h2>
+    <div class="gal" id="gal"></div>
+  </section>
+
+  <section>
+    <h2>Moving memories 🎬</h2>
+    <div class="vids" id="vids"></div>
   </section>
 
   <section>
@@ -242,6 +258,10 @@ $('heart').onclick=()=>{$('sweet').textContent=sweet[k++%sweet.length];drop(['�
 // Change to false before sending: brings back the countdown and password
 const UNLOCKED=false;
 if(UNLOCKED){clearInterval(timer);$('wait')?.remove();$('gate').remove();$('site').style.display='block';drop(['🎀','💖','✨','🌸'],80);if(!calm)setInterval(balloon,2500);}
+
+// Put image1.jpg to image9.jpg and video1.mp4 to video3.mp4 next to this file
+for(let n=1;n<=9;n++)$('gal').insertAdjacentHTML('beforeend',`<div class="ph">🎀<br>image${n}.jpg<img src="image${n}.jpg" alt="Memory ${n}" onerror="this.remove()"></div>`);
+for(let n=1;n<=3;n++)$('vids').insertAdjacentHTML('beforeend',`<div class="ph">🎬<br>video${n}.mp4<video src="video${n}.mp4" controls playsinline preload="metadata" onloadedmetadata="this.classList.add('ready')"></video></div>`);
 </script>
 </body>
 </html>
